@@ -1,0 +1,25 @@
+{
+  "name": "plantcare-api",
+  "version": "1.0.0",
+  "description": "**Project:** Industrial Maintenance & Work Order Management API  \r **Difficulty:** Medium  \r **Target:** Backend Internship Portfolio  \r **Duration:** 6 weeks",
+  "homepage": "https://github.com/f2pf2p3/PlantCare-API#readme",
+  "bugs": {
+    "url": "https://github.com/f2pf2p3/PlantCare-API/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/f2pf2p3/PlantCare-API.git"
+  },
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^5.3.0"
+  },
+  "devDependencies": {
+    "prisma": "^8.0.1",
+    "typescript": "^7.1.2"
+  }
+}
